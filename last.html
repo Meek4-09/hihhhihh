@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For My Love 💖</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #ffdde1, #ee9ca7);
+  color: #333;
+}
+
+header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #fff;
+}
+
+header p {
+  color: #fff;
+  max-width: 600px;
+  font-size: 1.1rem;
+}
+
+.scroll-hint {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.magazine {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 100px;
+  align-items: center;
+}
+
+.page:nth-child(even) {
+  grid-template-columns: 1fr 1fr;
+}
+
+.page img {
+  width: 100%;
+  border-radius: 25px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.text {
+  background: rgba(255,255,255,0.85);
+  padding: 30px;
+  border-radius: 25px;
+}
+
+.text h2 {
+  font-family: 'Playfair Display', serif;
+  color: #e75480;
+  margin-bottom: 15px;
+}
+
+.text p {
+  line-height: 1.7;
+}
+
+.video-page {
+  text-align: center;
+}
+
+.video-page video {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 25px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+footer {
+  text-align: center;
+  padding: 40px 20px 60px;
+}
+
+footer h2 {
+  font-family: 'Playfair Display', serif;
+  color: #fff;
+}
+
+.back-btn {
+  margin-top: 25px;
+  background: #fff;
+  color: #e75480;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.back-btn:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>My Valentine 💕</h1>
+  <p>A little magazine of memories, smiles, and love — made just for you.</p>
+  <div class="scroll-hint">Scroll down 💖</div>
+</header>
+
+<section class="magazine">
+
+  <!-- PAGE 1 -->
+  <div class="page">
+    <img src="firstpic.jpg" alt="Memory 1" />
+    <div class="text">
+      <h2>Page One</h2>
+      <p>This is literally our first pic together (naa mn nuun si eman hehe) pero tol i couldnt believe nga ma-akoa ka.</p>
+    </div>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page">
+    <div class="text">
+      <h2>Page Two</h2>
+      <p>Our first date togetherrrrr hshshshshsh. Gikan ta ani sa mass mygoshhh.</p>
+    </div>
+    <img src="firstdate.jpg" alt="Memory 2" />
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="page">
+    <img src="date2.jpg" alt="Memory 3" />
+    <div class="text">
+      <h2>Page Three</h2>
+      <p>MAO NI SECOND DATE NATOOOO💖. </p>
+    </div>
+  </div>
+
+  <!-- PAGE 4 -->
+  <div class="page">
+    <div class="text">
+      <h2>Page Four</h2>
+      <p>Mao ni time sige pa tag tambay sa rooftop tol. I just took this rooftop kay i was talking to myself how lucky i am nga na akoa ka</p>
+    </div>
+    <img src="sleep.jpg" alt="Memory 4" />
+  </div>
+
+  <!-- PAGE 5 -->
+  <div class="page">
+    <img src="laughing.jpg" alt="Memory 5" />
+    <div class="text">
+      <h2>Page Five</h2>
+      <p>Happy kayta aniii 💛</p>
+    </div>
+  </div>
+
+  <!-- PAGE 6 -->
+  <div class="page">
+    <div class="text">
+      <h2>Page Six</h2>
+      <p>Even sa pag visit ni lola, imo jd ko gikuyugan ba. Im so lucky to have you. Ga smile na ata si lola sa heaven ih hihi</p>
+    </div>
+    <img src="trip.jpg" alt="Memory 6" />
+  </div>
+
+  <!-- PAGE 7 -->
+  <div class="page">
+    <img src="cutie.jpg" alt="Memory 7" />
+    <div class="text">
+      <h2>Page Seven</h2>
+      <p>Look how cute you are ohhhhh🥹</p>
+    </div>
+  </div>
+
+  <!-- VIDEO PAGE -->
+  <div class="page video-page">
+    <video controls>
+      <source src="vidhehe.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+</section>
+
+<footer>
+  <h2>I Love You 💖</h2>
+  <button class="back-btn" onclick="location.href='2nd.html'">Back 💌</button>
+</footer>
+
+</body>
+</html>
